@@ -1,0 +1,196 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #111;
+    color: #eee;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    z-index: 1000;
+}
+header .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ffcc00;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1594737625785-cf9b6d3f4a34') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+.hero-text h1 {
+    font-size: 3rem;
+}
+.hero-text span {
+    color: #ffcc00;
+}
+.hero-text .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ffcc00;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.hero-text .btn:hover {
+    background: #fff;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    padding: 100px 60px;
+}
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #ffcc00;
+    margin-bottom: 40px;
+}
+
+/* ===== SOBRE MÍ ===== */
+.sobre .contenido {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.sobre img {
+    width: 400px;
+    border-radius: 20px;
+}
+.sobre .texto p {
+    margin-bottom: 15px;
+}
+
+/* ===== PLANES ===== */
+.planes-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.plan {
+    background: #222;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 280px;
+    transition: 0.3s;
+}
+.plan:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(255,255,255,0.1);
+}
+.plan.destacado {
+    border: 2px solid #ffcc00;
+}
+.plan button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.plan button:hover {
+    background: #fff;
+}
+
+/* ===== TESTIMONIOS ===== */
+.testimonios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+.testimonio {
+    background: #222;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 300px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* ===== CONTACTO ===== */
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.contacto input, .contacto textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+.contacto button {
+    background: #ffcc00;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.contacto button:hover {
+    background: #fff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* Animación de aparición */
+section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease;
+}
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
